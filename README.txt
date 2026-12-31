@@ -1,0 +1,1 @@
+Upload index.html and our-song.mp3 to the root of your GitHub repository. The family picture is embedded in index.html already. After committing both files, Vercel should redeploy automatically. The song player is the first section; the visitor taps Play, then Continue to your surprise.
